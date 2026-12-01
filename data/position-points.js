@@ -1263,6 +1263,120 @@ const POSITION_POINTS = {
     "kPts": 7,
     "defPts": 5
    }
+  },
+  "12": {
+   "milchreis": {
+    "qbPts": 25.3,
+    "rbPts": 47.7,
+    "wrPts": 54.2,
+    "tePts": 0,
+    "kPts": 11,
+    "defPts": 7
+   },
+   "bomba12": {
+    "qbPts": 7.16,
+    "rbPts": 60.2,
+    "wrPts": 63.1,
+    "tePts": 3.4,
+    "kPts": 9,
+    "defPts": 3
+   },
+   "svennyg": {
+    "qbPts": 26.54,
+    "rbPts": 60.3,
+    "wrPts": 26.2,
+    "tePts": 17.8,
+    "kPts": 6,
+    "defPts": 4
+   },
+   "jiggydee2312": {
+    "qbPts": 11.96,
+    "rbPts": 27.2,
+    "wrPts": 29.9,
+    "tePts": 28.4,
+    "kPts": 9,
+    "defPts": 8
+   },
+   "dickvanhurik": {
+    "qbPts": 10.24,
+    "rbPts": 30.7,
+    "wrPts": 36,
+    "tePts": 10.9,
+    "kPts": 4,
+    "defPts": 4
+   },
+   "teambeermode": {
+    "qbPts": 31.74,
+    "rbPts": 17.4,
+    "wrPts": 30.5,
+    "tePts": 4,
+    "kPts": 17,
+    "defPts": 14
+   },
+   "dseinn": {
+    "qbPts": 10.62,
+    "rbPts": 103.7,
+    "wrPts": 56.4,
+    "tePts": 4,
+    "kPts": 8,
+    "defPts": 10
+   },
+   "giantmarv": {
+    "qbPts": 24.54,
+    "rbPts": 76.7,
+    "wrPts": 56.8,
+    "tePts": 24.6,
+    "kPts": 0,
+    "defPts": 28
+   },
+   "r4xon": {
+    "qbPts": 17.8,
+    "rbPts": 80,
+    "wrPts": 39.5,
+    "tePts": 2.4,
+    "kPts": 10,
+    "defPts": 0
+   },
+   "danfre": {
+    "qbPts": 13.52,
+    "rbPts": 56,
+    "wrPts": 22.3,
+    "tePts": 19.3,
+    "kPts": 13,
+    "defPts": 20
+   },
+   "unicornsruegen": {
+    "qbPts": 19.14,
+    "rbPts": 39,
+    "wrPts": 28.8,
+    "tePts": 29.1,
+    "kPts": 10,
+    "defPts": 5
+   },
+   "lovethecheesehead": {
+    "qbPts": 18.42,
+    "rbPts": 6.6,
+    "wrPts": 22,
+    "tePts": 9.9,
+    "kPts": 4,
+    "defPts": 5
+   },
+   "americagrizlies": {
+    "qbPts": 5.54,
+    "rbPts": 7.1,
+    "wrPts": 34.3,
+    "tePts": 18.3,
+    "kPts": 15,
+    "defPts": 19
+   },
+   "angryducks": {
+    "qbPts": 16.82,
+    "rbPts": 20.9,
+    "wrPts": 56.3,
+    "tePts": 16.3,
+    "kPts": 8,
+    "defPts": 6
+   }
   }
  }
 };

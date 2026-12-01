@@ -1109,6 +1109,106 @@ const WEEKLY_SCORES = {
     "opponentPoints": 139.74,
     "medianResult": "W"
    }
+  ],
+  "12": [
+   {
+    "teamId": "jiggydee2312",
+    "points": 114.46,
+    "opponentId": "teambeermode",
+    "opponentPoints": 114.64,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "teambeermode",
+    "points": 114.64,
+    "opponentId": "jiggydee2312",
+    "opponentPoints": 114.46,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "dseinn",
+    "points": 192.72,
+    "opponentId": "giantmarv",
+    "opponentPoints": 210.64,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "giantmarv",
+    "points": 210.64,
+    "opponentId": "dseinn",
+    "opponentPoints": 192.72,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "unicornsruegen",
+    "points": 131.04,
+    "opponentId": "angryducks",
+    "opponentPoints": 124.32,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "angryducks",
+    "points": 124.32,
+    "opponentId": "unicornsruegen",
+    "opponentPoints": 131.04,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "dickvanhurik",
+    "points": 95.84,
+    "opponentId": "lovethecheesehead",
+    "opponentPoints": 65.92,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "lovethecheesehead",
+    "points": 65.92,
+    "opponentId": "dickvanhurik",
+    "opponentPoints": 95.84,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "r4xon",
+    "points": 149.7,
+    "opponentId": "danfre",
+    "opponentPoints": 144.12,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "danfre",
+    "points": 144.12,
+    "opponentId": "r4xon",
+    "opponentPoints": 149.7,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "svennyg",
+    "points": 140.84,
+    "opponentId": "americagrizlies",
+    "opponentPoints": 99.24,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "americagrizlies",
+    "points": 99.24,
+    "opponentId": "svennyg",
+    "opponentPoints": 140.84,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "milchreis",
+    "points": 145.2,
+    "opponentId": "bomba12",
+    "opponentPoints": 145.86,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "bomba12",
+    "points": 145.86,
+    "opponentId": "milchreis",
+    "opponentPoints": 145.2,
+    "medianResult": "W"
+   }
   ]
  }
 };
