@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-07T01:32:06.601Z",
+  "generatedAt": "2026-12-07T10:38:48.637Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -247,7 +247,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 26.8,
           "last3AvgPoints": 29,
-          "projPoints": 26.7
+          "projPoints": 26.6
         },
         {
           "name": "Denver Broncos",
@@ -523,7 +523,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 26.8,
           "last3AvgPoints": 29,
-          "projPoints": 26.7
+          "projPoints": 26.6
         },
         {
           "name": "Denver Broncos",
@@ -854,7 +854,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 1.3,
-          "projPoints": 5.6
+          "projPoints": 5.5
         },
         {
           "name": "Parker Washington",
@@ -1650,7 +1650,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 20.4,
           "last3AvgPoints": 23.6,
-          "projPoints": 17.5
+          "projPoints": 17.6
         },
         {
           "name": "Justin Herbert",
@@ -1694,7 +1694,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 10,
           "last3AvgPoints": 9.7,
-          "projPoints": 16.4
+          "projPoints": 16.3
         }
       ],
       "flaggedCount": 0
