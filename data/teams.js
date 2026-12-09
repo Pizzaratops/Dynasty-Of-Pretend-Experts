@@ -15,7 +15,7 @@ const LEAGUE_TEAMS = [
   {"id":"svennyg","name":"SvenNYG","emoji":"🗽","owner":"SvenNYG","sleeperUser":"SvenNYG","rosterId":3,"userId":"694616238902575104"},
   {"id":"jiggydee2312","name":"Berlin Lightning Sloths","emoji":"🦥","owner":"jiggydee2312","sleeperUser":"jiggydee2312","rosterId":4,"userId":"1219608182842728448"},
   {"id":"dickvanhurik","name":"South Steglitz Sharknados","emoji":"🦈","owner":"DickVanHurik","sleeperUser":"DickVanHurik","rosterId":5,"userId":"1220540378319425536"},
-  {"id":"teambeermode","name":"RioRainRats","emoji":"🐀","owner":"TeamBeermode","sleeperUser":"TeamBeermode","rosterId":6,"userId":"1126796958577807360"},
+  {"id":"teambeermode","name":"Team Beermode ","emoji":"🐀","owner":"TeamBeermode","sleeperUser":"TeamBeermode","rosterId":6,"userId":"1126796958577807360"},
   {"id":"dseinn","name":"dseinn","emoji":"🎯","owner":"dseinn","sleeperUser":"dseinn","rosterId":7,"userId":"736344959132778496"},
   {"id":"giantmarv","name":"Tempelhof Thunder Turtles","emoji":"🐢","owner":"GiantMarv","sleeperUser":"GiantMarv","rosterId":8,"userId":"870677627218882560"},
   {"id":"r4xon","name":"Husum Husos","emoji":"🌊","owner":"R4xon","sleeperUser":"R4xon","rosterId":9,"userId":"1137072884335190016"},

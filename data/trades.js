@@ -12,6 +12,20 @@
 
 const TRADES = [
  {
+  "date": "2026-12-08",
+  "week": 13,
+  "teamA": "Team Beermode ",
+  "teamAGives": [
+   "Stefon Diggs"
+  ],
+  "teamB": "Husum Husos",
+  "teamBGives": [
+   "2028 3rd (via San José Salamancas)",
+   "2027 3rd"
+  ],
+  "id": "1436096097364746240"
+ },
+ {
   "date": "2026-11-15",
   "week": 10,
   "teamA": "Tokyo Titi Twisters",
@@ -54,14 +68,14 @@ const TRADES = [
  {
   "date": "2026-11-10",
   "week": 9,
-  "teamA": "RioRainRats",
+  "teamA": "Team Beermode ",
   "teamAGives": [
    "Kaleb Johnson"
   ],
   "teamB": "San José Salamancas",
   "teamBGives": [
    "2028 3rd (via South Steglitz Sharknados)",
-   "2027 4th (via RioRainRats)"
+   "2027 4th (via Team Beermode )"
   ],
   "id": "1425963107250888704"
  },
@@ -87,7 +101,7 @@ const TRADES = [
    "2028 2nd",
    "2029 3rd"
   ],
-  "teamB": "RioRainRats",
+  "teamB": "Team Beermode ",
   "teamBGives": [
    "Derrick Henry",
    "Chris Olave"
@@ -229,7 +243,7 @@ const TRADES = [
    "2027 4th",
    "2027 3rd (via AngryDucks)"
   ],
-  "teamB": "RioRainRats",
+  "teamB": "Team Beermode ",
   "teamBGives": [
    "Josh Jacobs"
   ],
@@ -269,7 +283,7 @@ const TRADES = [
    "David Njoku",
    "2028 3rd"
   ],
-  "teamB": "RioRainRats",
+  "teamB": "Team Beermode ",
   "teamBGives": [
    "Blake Corum"
   ],
@@ -341,7 +355,7 @@ const TRADES = [
   "teamAGives": [
    "2026 4th (via San José Salamancas)",
    "2026 4th (via Blowout Arctic Yetis)",
-   "2026 4th (via RioRainRats)"
+   "2026 4th (via Team Beermode )"
   ],
   "teamB": "San José Salamancas",
   "teamBGives": [
@@ -497,7 +511,7 @@ const TRADES = [
  {
   "date": "2026-03-04",
   "week": 1,
-  "teamA": "RioRainRats",
+  "teamA": "Team Beermode ",
   "teamAGives": [
    "2026 1st",
    "2026 4th"
@@ -547,13 +561,13 @@ const FUTURE_PICKS = {
   },
   {
    "round": "1st",
-   "from": "RioRainRats",
-   "owner": "San José Salamancas"
+   "from": "South Steglitz Sharknados",
+   "owner": "UnicornsRuegen"
   },
   {
    "round": "1st",
-   "from": "South Steglitz Sharknados",
-   "owner": "UnicornsRuegen"
+   "from": "Team Beermode ",
+   "owner": "San José Salamancas"
   },
   {
    "round": "1st",
@@ -608,7 +622,7 @@ const FUTURE_PICKS = {
   {
    "round": "3rd",
    "from": "AngryDucks",
-   "owner": "RioRainRats"
+   "owner": "Team Beermode "
   },
   {
    "round": "3rd",
@@ -619,6 +633,11 @@ const FUTURE_PICKS = {
    "round": "3rd",
    "from": "dseinn",
    "owner": "Berlin Lightning Sloths"
+  },
+  {
+   "round": "3rd",
+   "from": "Husum Husos",
+   "owner": "Team Beermode "
   },
   {
    "round": "3rd",
@@ -648,7 +667,7 @@ const FUTURE_PICKS = {
   {
    "round": "4th",
    "from": "Tokyo Titi Twisters",
-   "owner": "RioRainRats"
+   "owner": "Team Beermode "
   }
  ],
  "2028": [
@@ -670,7 +689,7 @@ const FUTURE_PICKS = {
   {
    "round": "1st",
    "from": "Tokyo Titi Twisters",
-   "owner": "RioRainRats"
+   "owner": "Team Beermode "
   },
   {
    "round": "2nd",
@@ -685,7 +704,7 @@ const FUTURE_PICKS = {
   {
    "round": "2nd",
    "from": "Tokyo Titi Twisters",
-   "owner": "RioRainRats"
+   "owner": "Team Beermode "
   },
   {
    "round": "3rd",
@@ -695,17 +714,17 @@ const FUTURE_PICKS = {
   {
    "round": "3rd",
    "from": "San José Salamancas",
-   "owner": "Husum Husos"
+   "owner": "Team Beermode "
   },
   {
    "round": "3rd",
    "from": "South Steglitz Sharknados",
-   "owner": "RioRainRats"
+   "owner": "Team Beermode "
   },
   {
    "round": "3rd",
    "from": "Tokyo Titi Twisters",
-   "owner": "RioRainRats"
+   "owner": "Team Beermode "
   }
  ],
  "2029": [
@@ -722,7 +741,7 @@ const FUTURE_PICKS = {
   {
    "round": "3rd",
    "from": "Tokyo Titi Twisters",
-   "owner": "RioRainRats"
+   "owner": "Team Beermode "
   },
   {
    "round": "4th",

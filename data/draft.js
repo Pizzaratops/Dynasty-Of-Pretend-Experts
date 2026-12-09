@@ -23,13 +23,13 @@ const DRAFT_ORDER = [
   "South Steglitz Sharknados",
   "AngryDucks",
   "Tempelhof Thunder Turtles",
-  "RioRainRats",
+  "Team Beermode ",
   "Tokyo Titi Twisters",
   "San José Salamancas",
   "Blowout Arctic Yetis",
   "danfre"
 ];
-const DRAFT_TEAMS = [{"team":"Tokyo Titi Twisters","keepers":[]},{"team":"Blowout Arctic Yetis","keepers":[]},{"team":"SvenNYG","keepers":[]},{"team":"Berlin Lightning Sloths","keepers":[]},{"team":"South Steglitz Sharknados","keepers":[]},{"team":"RioRainRats","keepers":[]},{"team":"dseinn","keepers":[]},{"team":"Tempelhof Thunder Turtles","keepers":[]},{"team":"Husum Husos","keepers":[]},{"team":"danfre","keepers":[]},{"team":"UnicornsRuegen","keepers":[]},{"team":"San José Salamancas","keepers":[]},{"team":"AmericanWildfireGrizzlies","keepers":[]},{"team":"AngryDucks","keepers":[]}];
+const DRAFT_TEAMS = [{"team":"Tokyo Titi Twisters","keepers":[]},{"team":"Blowout Arctic Yetis","keepers":[]},{"team":"SvenNYG","keepers":[]},{"team":"Berlin Lightning Sloths","keepers":[]},{"team":"South Steglitz Sharknados","keepers":[]},{"team":"Team Beermode ","keepers":[]},{"team":"dseinn","keepers":[]},{"team":"Tempelhof Thunder Turtles","keepers":[]},{"team":"Husum Husos","keepers":[]},{"team":"danfre","keepers":[]},{"team":"UnicornsRuegen","keepers":[]},{"team":"San José Salamancas","keepers":[]},{"team":"AmericanWildfireGrizzlies","keepers":[]},{"team":"AngryDucks","keepers":[]}];
 const DRAFT_RESULTS = {
  "1": [
   {
@@ -196,7 +196,7 @@ const DRAFT_RESULTS = {
    "pickNo": 23
   },
   {
-   "team": "RioRainRats",
+   "team": "Team Beermode ",
    "name": "Germie Bernard",
    "nfl": "PIT",
    "pos": "WR",
