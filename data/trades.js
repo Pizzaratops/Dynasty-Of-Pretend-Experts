@@ -12,6 +12,24 @@
 
 const TRADES = [
  {
+  "date": "2026-12-09",
+  "week": 13,
+  "teamA": "Blowout Arctic Yetis",
+  "teamAGives": [
+   "Justin Herbert",
+   "Quinshon Judkins",
+   "2027 2nd (via San José Salamancas)",
+   "2029 3rd"
+  ],
+  "teamB": "San José Salamancas",
+  "teamBGives": [
+   "2029 1st",
+   "2029 2nd",
+   "2028 1st (via dseinn)"
+  ],
+  "id": "1436106451700432896"
+ },
+ {
   "date": "2026-12-08",
   "week": 13,
   "teamA": "Team Beermode ",
@@ -601,11 +619,6 @@ const FUTURE_PICKS = {
   },
   {
    "round": "2nd",
-   "from": "San José Salamancas",
-   "owner": "Blowout Arctic Yetis"
-  },
-  {
-   "round": "2nd",
    "from": "South Steglitz Sharknados",
    "owner": "Tempelhof Thunder Turtles"
   },
@@ -679,7 +692,7 @@ const FUTURE_PICKS = {
   {
    "round": "1st",
    "from": "dseinn",
-   "owner": "San José Salamancas"
+   "owner": "Blowout Arctic Yetis"
   },
   {
    "round": "1st",
@@ -735,8 +748,23 @@ const FUTURE_PICKS = {
   },
   {
    "round": "1st",
+   "from": "San José Salamancas",
+   "owner": "Blowout Arctic Yetis"
+  },
+  {
+   "round": "1st",
    "from": "UnicornsRuegen",
    "owner": "Blowout Arctic Yetis"
+  },
+  {
+   "round": "2nd",
+   "from": "San José Salamancas",
+   "owner": "Blowout Arctic Yetis"
+  },
+  {
+   "round": "3rd",
+   "from": "Blowout Arctic Yetis",
+   "owner": "San José Salamancas"
   },
   {
    "round": "3rd",
