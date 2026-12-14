@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-14T01:26:03.089Z",
+  "generatedAt": "2026-12-14T16:28:47.653Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -601,7 +601,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 6.8,
-          "projPoints": 9.9
+          "projPoints": 9.8
         },
         {
           "name": "Quinn Ewers",
@@ -1462,7 +1462,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 2.5,
           "last3AvgPoints": 5.6,
-          "projPoints": 8
+          "projPoints": 7.9
         },
         {
           "name": "Darren Waller",
@@ -1506,7 +1506,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": -0.2,
           "last3AvgPoints": 3.7,
-          "projPoints": 6.9
+          "projPoints": 7
         },
         {
           "name": "Amon-Ra St. Brown",
