@@ -1491,6 +1491,120 @@ const POSITION_POINTS = {
     "kPts": 9,
     "defPts": 10
    }
+  },
+  "14": {
+   "milchreis": {
+    "qbPts": 17.88,
+    "rbPts": 38.8,
+    "wrPts": 94.1,
+    "tePts": 8.5,
+    "kPts": 2,
+    "defPts": 1
+   },
+   "bomba12": {
+    "qbPts": 15.92,
+    "rbPts": 0.5,
+    "wrPts": 84.6,
+    "tePts": 8.7,
+    "kPts": 9,
+    "defPts": 5
+   },
+   "svennyg": {
+    "qbPts": 4.82,
+    "rbPts": 31.4,
+    "wrPts": 13.2,
+    "tePts": 35.8,
+    "kPts": 8,
+    "defPts": 10
+   },
+   "jiggydee2312": {
+    "qbPts": 10.34,
+    "rbPts": 3,
+    "wrPts": 61.5,
+    "tePts": 4.2,
+    "kPts": 9,
+    "defPts": 16
+   },
+   "dickvanhurik": {
+    "qbPts": 6.54,
+    "rbPts": 54.9,
+    "wrPts": 41,
+    "tePts": 16.5,
+    "kPts": 6,
+    "defPts": 3
+   },
+   "teambeermode": {
+    "qbPts": 2.96,
+    "rbPts": 17.5,
+    "wrPts": 31.8,
+    "tePts": 5.9,
+    "kPts": 15,
+    "defPts": 12
+   },
+   "dseinn": {
+    "qbPts": 29.28,
+    "rbPts": 29.5,
+    "wrPts": 42,
+    "tePts": 19.6,
+    "kPts": 16,
+    "defPts": 5
+   },
+   "giantmarv": {
+    "qbPts": 14.26,
+    "rbPts": 45.1,
+    "wrPts": 21.3,
+    "tePts": 34,
+    "kPts": 2,
+    "defPts": 5
+   },
+   "r4xon": {
+    "qbPts": 19.48,
+    "rbPts": 61.4,
+    "wrPts": 33,
+    "tePts": 2,
+    "kPts": 11,
+    "defPts": 14
+   },
+   "danfre": {
+    "qbPts": 21.54,
+    "rbPts": 58.1,
+    "wrPts": 29.3,
+    "tePts": 12.6,
+    "kPts": 9,
+    "defPts": 7
+   },
+   "unicornsruegen": {
+    "qbPts": 14.68,
+    "rbPts": 35.8,
+    "wrPts": 68.4,
+    "tePts": 9.8,
+    "kPts": 13,
+    "defPts": 7
+   },
+   "lovethecheesehead": {
+    "qbPts": 26.5,
+    "rbPts": 14.9,
+    "wrPts": 49.8,
+    "tePts": 0,
+    "kPts": 5,
+    "defPts": 1
+   },
+   "americagrizlies": {
+    "qbPts": 36.14,
+    "rbPts": 26.1,
+    "wrPts": 37.8,
+    "tePts": 7.3,
+    "kPts": 9,
+    "defPts": 11
+   },
+   "angryducks": {
+    "qbPts": 25.84,
+    "rbPts": 25.9,
+    "wrPts": 94.9,
+    "tePts": 6.4,
+    "kPts": 13,
+    "defPts": 4
+   }
   }
  }
 };

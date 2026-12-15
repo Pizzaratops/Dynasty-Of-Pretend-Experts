@@ -1309,6 +1309,106 @@ const WEEKLY_SCORES = {
     "opponentPoints": 124.7,
     "medianResult": "W"
    }
+  ],
+  "14": [
+   {
+    "teamId": "jiggydee2312",
+    "points": 104.04,
+    "opponentId": "angryducks",
+    "opponentPoints": 170.04,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "angryducks",
+    "points": 170.04,
+    "opponentId": "jiggydee2312",
+    "opponentPoints": 104.04,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "dickvanhurik",
+    "points": 127.94,
+    "opponentId": "giantmarv",
+    "opponentPoints": 121.66,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "giantmarv",
+    "points": 121.66,
+    "opponentId": "dickvanhurik",
+    "opponentPoints": 127.94,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "teambeermode",
+    "points": 85.16,
+    "opponentId": "danfre",
+    "opponentPoints": 137.54,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "danfre",
+    "points": 137.54,
+    "opponentId": "teambeermode",
+    "opponentPoints": 85.16,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "svennyg",
+    "points": 103.22,
+    "opponentId": "dseinn",
+    "opponentPoints": 141.38,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "dseinn",
+    "points": 141.38,
+    "opponentId": "svennyg",
+    "opponentPoints": 103.22,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "milchreis",
+    "points": 162.28,
+    "opponentId": "unicornsruegen",
+    "opponentPoints": 148.68,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "unicornsruegen",
+    "points": 148.68,
+    "opponentId": "milchreis",
+    "opponentPoints": 162.28,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "bomba12",
+    "points": 123.72,
+    "opponentId": "lovethecheesehead",
+    "opponentPoints": 97.2,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "lovethecheesehead",
+    "points": 97.2,
+    "opponentId": "bomba12",
+    "opponentPoints": 123.72,
+    "medianResult": "L"
+   },
+   {
+    "teamId": "r4xon",
+    "points": 140.88,
+    "opponentId": "americagrizlies",
+    "opponentPoints": 127.34,
+    "medianResult": "W"
+   },
+   {
+    "teamId": "americagrizlies",
+    "points": 127.34,
+    "opponentId": "r4xon",
+    "opponentPoints": 140.88,
+    "medianResult": "L"
+   }
   ]
  }
 };
