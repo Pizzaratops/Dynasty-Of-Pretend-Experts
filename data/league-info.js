@@ -10,7 +10,7 @@ const LEAGUE_INFO = {
  "leagueId": "1312799736218017792",
  "name": "Dynasty of Pretend Experts (real)",
  "season": 2026,
- "status": "in_season",
+ "status": "post_season",
  "avatar": "b8c46e38d0d88cf7ba79effe515e8ba2",
  "totalRosters": 14,
  "rosterPositions": [
@@ -105,5 +105,5 @@ const LEAGUE_INFO = {
  "nflWeek": 15,
  "lastScoredWeek": 14,
  "previousLeagueId": null,
- "syncedAt": "2026-12-16T05:56:32.400Z"
+ "syncedAt": "2026-12-16T17:13:33.344Z"
 };
