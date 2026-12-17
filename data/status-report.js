@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-17T01:10:55.063Z",
+  "generatedAt": "2026-12-17T07:51:46.799Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -247,7 +247,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 42.1,
           "last3AvgPoints": 24.7,
-          "projPoints": 25.2
+          "projPoints": 25.1
         },
         {
           "name": "Denver Broncos",
@@ -501,7 +501,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 42.1,
           "last3AvgPoints": 24.7,
-          "projPoints": 25.2
+          "projPoints": 25.1
         },
         {
           "name": "Sean Tucker",
@@ -546,7 +546,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 3,
           "last3AvgPoints": 15.5,
-          "projPoints": 9.2
+          "projPoints": 9.1
         },
         {
           "name": "Brevyn Spann-Ford",
@@ -667,7 +667,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 6.7,
           "last3AvgPoints": 8,
-          "projPoints": 4.6
+          "projPoints": 4.5
         },
         {
           "name": "Sam Roush",
@@ -755,7 +755,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 6.7,
           "last3AvgPoints": 6.7,
-          "projPoints": 5.7
+          "projPoints": 5.6
         },
         {
           "name": "George Kittle",
@@ -843,7 +843,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 19.5,
           "last3AvgPoints": 24.4,
-          "projPoints": 22.9
+          "projPoints": 23
         },
         {
           "name": "Rashid Shaheed",
@@ -932,7 +932,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 18,
           "last3AvgPoints": 13.7,
-          "projPoints": 13.7
+          "projPoints": 13.8
         },
         {
           "name": "Ricky Pearsall",
@@ -987,7 +987,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 12.9,
           "last3AvgPoints": 12.6,
-          "projPoints": 11.8
+          "projPoints": 11.9
         },
         {
           "name": "TreVeyon Henderson",
@@ -1097,7 +1097,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 19.5,
           "last3AvgPoints": 24.4,
-          "projPoints": 22.9
+          "projPoints": 23
         },
         {
           "name": "Jordan Mason",
@@ -1418,7 +1418,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 12.4,
           "last3AvgPoints": 12.1,
-          "projPoints": 10.8
+          "projPoints": 10.9
         },
         {
           "name": "Colston Loveland",
@@ -1639,7 +1639,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 20,
           "last3AvgPoints": 10.3,
-          "projPoints": 14.3
+          "projPoints": 14.2
         },
         {
           "name": "Mike Gesicki",
@@ -1683,7 +1683,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 33.6,
           "last3AvgPoints": 20.3,
-          "projPoints": 15.3
+          "projPoints": 15.4
         },
         {
           "name": "Rachaad White",
@@ -1761,7 +1761,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5,
           "last3AvgPoints": 8,
-          "projPoints": 7.3
+          "projPoints": 7.4
         },
         {
           "name": "Houston Texans",
