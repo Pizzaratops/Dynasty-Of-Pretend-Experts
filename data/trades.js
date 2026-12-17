@@ -12,6 +12,19 @@
 
 const TRADES = [
  {
+  "date": "2026-12-17",
+  "week": 15,
+  "teamA": "Tokyo Titi Twisters",
+  "teamAGives": [
+   "Xavier Worthy"
+  ],
+  "teamB": "SvenNYG",
+  "teamBGives": [
+   "Bucky Irving"
+  ],
+  "id": "1439355782041698304"
+ },
+ {
   "date": "2026-12-09",
   "week": 13,
   "teamA": "Blowout Arctic Yetis",
