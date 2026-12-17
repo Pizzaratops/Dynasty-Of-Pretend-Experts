@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-17T07:51:46.799Z",
+  "generatedAt": "2026-12-17T14:42:45.802Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -446,7 +446,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 8.6,
           "last3AvgPoints": 9.1,
-          "projPoints": 13.2
+          "projPoints": 13
         },
         {
           "name": "Josh Jacobs",
@@ -1009,7 +1009,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.6,
           "last3AvgPoints": 4.6,
-          "projPoints": 8.4
+          "projPoints": 8.6
         },
         {
           "name": "Carnell Tate",
@@ -1495,7 +1495,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 3,
           "last3AvgPoints": 2.9,
-          "projPoints": 7.6
+          "projPoints": 7.5
         },
         {
           "name": "Amon-Ra St. Brown",
