@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-18T07:26:21.807Z",
+  "generatedAt": "2026-12-18T14:28:36.758Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -457,7 +457,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 18.1,
           "last3AvgPoints": 14.4,
-          "projPoints": 16.5
+          "projPoints": 16.6
         },
         {
           "name": "Tyler Bass",
@@ -1020,7 +1020,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.2,
           "last3AvgPoints": 25.3,
-          "projPoints": 15.6
+          "projPoints": 15.5
         },
         {
           "name": "Nicholas Singleton",
@@ -1119,7 +1119,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 26.5,
           "last3AvgPoints": 22.5,
-          "projPoints": 16.1
+          "projPoints": 16
         },
         {
           "name": "Brenton Strange",
@@ -1241,7 +1241,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.2,
           "last3AvgPoints": 25.3,
-          "projPoints": 15.6
+          "projPoints": 15.5
         },
         {
           "name": "Malachi Fields",
