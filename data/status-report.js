@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-19T17:57:29.936Z",
+  "generatedAt": "2026-12-19T20:47:05.463Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -225,7 +225,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 8.6,
           "last3AvgPoints": 5.4,
-          "projPoints": 12
+          "projPoints": 11.9
         },
         {
           "name": "Evan Hull",
@@ -457,7 +457,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": null,
-          "projPoints": 6.1
+          "projPoints": 6
         },
         {
           "name": "Josh Jacobs",
@@ -468,7 +468,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 18.1,
           "last3AvgPoints": 14.4,
-          "projPoints": 16.8
+          "projPoints": 16.6
         },
         {
           "name": "Tyler Bass",
@@ -501,7 +501,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 8.6,
           "last3AvgPoints": 5.4,
-          "projPoints": 12
+          "projPoints": 11.9
         },
         {
           "name": "Jaxon Smith-Njigba",
@@ -1219,7 +1219,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 25.4,
           "last3AvgPoints": 18.6,
-          "projPoints": 18.2
+          "projPoints": 18
         },
         {
           "name": "Colston Loveland",
@@ -1263,7 +1263,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": null,
-          "projPoints": 8.3
+          "projPoints": 8.4
         },
         {
           "name": "Antonio Williams",
@@ -1506,7 +1506,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 20.2,
           "last3AvgPoints": 15.8,
-          "projPoints": 14.7
+          "projPoints": 14.8
         },
         {
           "name": "Parker Washington",
@@ -1595,7 +1595,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": null,
-          "projPoints": 8.3
+          "projPoints": 8.4
         },
         {
           "name": "KC Concepcion Jr.",
