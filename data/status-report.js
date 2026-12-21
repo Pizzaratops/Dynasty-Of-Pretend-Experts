@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-21T11:17:32.825Z",
+  "generatedAt": "2026-12-21T20:30:04.702Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -281,7 +281,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.5,
           "last3AvgPoints": 6.2,
-          "projPoints": 10.3
+          "projPoints": 10.2
         },
         {
           "name": "Caleb Williams",
@@ -722,7 +722,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.8,
           "last3AvgPoints": 7.5,
-          "projPoints": 4.8
+          "projPoints": 4.7
         },
         {
           "name": "Demarcus Robinson",
@@ -1053,7 +1053,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 7.3,
           "last3AvgPoints": 9.1,
-          "projPoints": 6.2
+          "projPoints": 6.1
         },
         {
           "name": "Aaron Jones Sr.",
@@ -1197,7 +1197,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 1.1,
           "last3AvgPoints": 1.8,
-          "projPoints": 2.7
+          "projPoints": 2.6
         },
         {
           "name": "Matthew Golden",
@@ -1462,7 +1462,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 15.9,
           "last3AvgPoints": 12.8,
-          "projPoints": 17.7
+          "projPoints": 17.6
         },
         {
           "name": "DJ Moore",
@@ -1971,7 +1971,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 7.5,
           "last3AvgPoints": 21.7,
-          "projPoints": 13.3
+          "projPoints": 13.1
         },
         {
           "name": "Trey McBride",
