@@ -1409,6 +1409,92 @@ const WEEKLY_SCORES = {
     "opponentPoints": 140.88,
     "medianResult": "L"
    }
+  ],
+  "15": [
+   {
+    "teamId": "r4xon",
+    "points": 132.18,
+    "opponentId": "unicornsruegen",
+    "opponentPoints": 88.88,
+    "playoff": true
+   },
+   {
+    "teamId": "unicornsruegen",
+    "points": 88.88,
+    "opponentId": "r4xon",
+    "opponentPoints": 132.18,
+    "playoff": true
+   },
+   {
+    "teamId": "milchreis",
+    "points": 202.04,
+    "opponentId": "dseinn",
+    "opponentPoints": 141.1,
+    "playoff": true
+   },
+   {
+    "teamId": "dseinn",
+    "points": 141.1,
+    "opponentId": "milchreis",
+    "opponentPoints": 202.04,
+    "playoff": true
+   },
+   {
+    "teamId": "dickvanhurik",
+    "points": 178.38,
+    "opponentId": "danfre",
+    "opponentPoints": 137.46,
+    "playoff": true
+   },
+   {
+    "teamId": "danfre",
+    "points": 137.46,
+    "opponentId": "dickvanhurik",
+    "opponentPoints": 178.38,
+    "playoff": true
+   },
+   {
+    "teamId": "bomba12",
+    "points": 141.24,
+    "opponentId": "giantmarv",
+    "opponentPoints": 158.9,
+    "playoff": true
+   },
+   {
+    "teamId": "giantmarv",
+    "points": 158.9,
+    "opponentId": "bomba12",
+    "opponentPoints": 141.24,
+    "playoff": true
+   },
+   {
+    "teamId": "teambeermode",
+    "points": 142.2,
+    "opponentId": "americagrizlies",
+    "opponentPoints": 127.74,
+    "playoff": true
+   },
+   {
+    "teamId": "americagrizlies",
+    "points": 127.74,
+    "opponentId": "teambeermode",
+    "opponentPoints": 142.2,
+    "playoff": true
+   },
+   {
+    "teamId": "svennyg",
+    "points": 105.64,
+    "opponentId": "angryducks",
+    "opponentPoints": 135.24,
+    "playoff": true
+   },
+   {
+    "teamId": "angryducks",
+    "points": 135.24,
+    "opponentId": "svennyg",
+    "opponentPoints": 105.64,
+    "playoff": true
+   }
   ]
  }
 };
