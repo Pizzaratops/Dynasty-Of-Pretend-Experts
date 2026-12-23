@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-22T23:59:51.648Z",
+  "generatedAt": "2026-12-23T04:58:01.056Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -203,7 +203,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 13.9,
           "last3AvgPoints": 6.6,
-          "projPoints": 8.9
+          "projPoints": 9
         },
         {
           "name": "Brian Robinson Jr.",
@@ -325,7 +325,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.4,
           "last3AvgPoints": 16.2,
-          "projPoints": 13.8
+          "projPoints": 13.9
         },
         {
           "name": "Brock Bowers",
@@ -729,7 +729,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "MIN",
           "isStarter": true,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": 9.3,
           "last3AvgPoints": 11.9,
@@ -1075,7 +1075,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 14,
           "last3AvgPoints": 14.4,
-          "projPoints": 7.2
+          "projPoints": 7.3
         },
         {
           "name": "Cade Otton",
@@ -1259,7 +1259,7 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "WAS",
           "isStarter": false,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": 14.6,
           "last3AvgPoints": 14.6,
@@ -1307,7 +1307,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 30.5,
           "last3AvgPoints": 26.3,
-          "projPoints": 16.9
+          "projPoints": 17
         },
         {
           "name": "Tucker Kraft",
@@ -1451,7 +1451,7 @@ const STATUS_REPORT_DATA = {
           "flag": true,
           "lastGamePoints": null,
           "last3AvgPoints": 10.6,
-          "projPoints": 4.8
+          "projPoints": 4.9
         },
         {
           "name": "Patrick Mahomes",
