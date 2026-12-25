@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-25T03:38:50.028Z",
+  "generatedAt": "2026-12-25T11:11:36.703Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -281,7 +281,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 2.7,
           "last3AvgPoints": 5.8,
-          "projPoints": 10
+          "projPoints": 10.1
         },
         {
           "name": "Caleb Williams",
@@ -656,7 +656,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 10.6,
           "last3AvgPoints": 5.8,
-          "projPoints": 6.7
+          "projPoints": 6.8
         },
         {
           "name": "Carnell Tate",
@@ -744,7 +744,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.6,
           "last3AvgPoints": 24.1,
-          "projPoints": 19.8
+          "projPoints": 19.9
         },
         {
           "name": "Jordan Mason",
@@ -965,7 +965,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 8.7,
           "last3AvgPoints": 11,
-          "projPoints": 9.8
+          "projPoints": 9.9
         },
         {
           "name": "Hunter Henry",
@@ -987,7 +987,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 2.1,
-          "projPoints": 2.7
+          "projPoints": 2.8
         },
         {
           "name": "Cooper Kupp",
@@ -1009,7 +1009,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 11.8,
           "last3AvgPoints": 11.5,
-          "projPoints": 11.1
+          "projPoints": 11.2
         },
         {
           "name": "Courtland Sutton",
@@ -1086,7 +1086,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.6,
           "last3AvgPoints": 24.1,
-          "projPoints": 19.8
+          "projPoints": 19.9
         },
         {
           "name": "Rashid Shaheed",
@@ -1451,7 +1451,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 6.5,
           "last3AvgPoints": 12.5,
-          "projPoints": 17.6
+          "projPoints": 17.7
         },
         {
           "name": "DJ Moore",
@@ -1529,7 +1529,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 2.2,
           "last3AvgPoints": 5.4,
-          "projPoints": 5.3
+          "projPoints": 5.4
         },
         {
           "name": "Colston Loveland",
@@ -1595,7 +1595,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 3.3,
           "last3AvgPoints": 10.7,
-          "projPoints": 9.5
+          "projPoints": 9.6
         },
         {
           "name": "Mike Evans",
@@ -1606,7 +1606,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 15.6,
           "last3AvgPoints": 9.3,
-          "projPoints": 14.2
+          "projPoints": 14.3
         },
         {
           "name": "DJ Moore",
