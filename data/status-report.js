@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-26T21:09:03.403Z",
+  "generatedAt": "2026-12-27T01:04:32.897Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -38,7 +38,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 15.8,
           "last3AvgPoints": 10.3,
-          "projPoints": 16.1
+          "projPoints": 16
         },
         {
           "name": "Brock Bowers",
@@ -93,7 +93,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 7,
           "last3AvgPoints": 8.7,
-          "projPoints": 10.1
+          "projPoints": 10
         },
         {
           "name": "Bhayshul Tuten",
@@ -303,7 +303,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 15.8,
           "last3AvgPoints": 10.3,
-          "projPoints": 16.1
+          "projPoints": 16
         },
         {
           "name": "Bucky Irving",
@@ -369,7 +369,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 19.2,
           "last3AvgPoints": 12.7,
-          "projPoints": 10.9
+          "projPoints": 11
         },
         {
           "name": "Tory Horton",
@@ -424,7 +424,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 2.4,
           "last3AvgPoints": 3.7,
-          "projPoints": 9.1
+          "projPoints": 9.2
         },
         {
           "name": "Makai Lemon",
@@ -762,7 +762,7 @@ const STATUS_REPORT_DATA = {
           "pos": "QB",
           "nfl": "IND",
           "isStarter": false,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": 16.4,
           "last3AvgPoints": 21.5,
@@ -1186,7 +1186,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 7,
           "last3AvgPoints": 8.7,
-          "projPoints": 10.1
+          "projPoints": 10
         },
         {
           "name": "Corey Kiner",
@@ -1263,7 +1263,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 14.6,
           "last3AvgPoints": 14.6,
-          "projPoints": 9.3
+          "projPoints": 9.2
         },
         {
           "name": "Nico Collins",
@@ -1469,7 +1469,7 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "BUF",
           "isStarter": true,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": 26.3,
           "last3AvgPoints": 16.1,
@@ -1624,7 +1624,7 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "BUF",
           "isStarter": true,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": 29.3,
           "last3AvgPoints": 18.9,
@@ -1690,8 +1690,8 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "CIN",
           "isStarter": true,
-          "status": "Q",
-          "flag": false,
+          "status": "O",
+          "flag": true,
           "lastGamePoints": 11.1,
           "last3AvgPoints": 14.1,
           "projPoints": null
@@ -1708,7 +1708,7 @@ const STATUS_REPORT_DATA = {
           "projPoints": null
         }
       ],
-      "flaggedCount": 1
+      "flaggedCount": 2
     },
     {
       "id": "beyaz-sleeper-1402417765519781888",
@@ -1783,7 +1783,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 1,
           "last3AvgPoints": 5.3,
-          "projPoints": 8.7
+          "projPoints": 8.6
         }
       ],
       "flaggedCount": 0
@@ -1883,7 +1883,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 2.6,
           "last3AvgPoints": 2.9,
-          "projPoints": 10.7
+          "projPoints": 10.6
         },
         {
           "name": "Eli Stowers",
@@ -1905,7 +1905,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 16.5,
           "last3AvgPoints": 15.3,
-          "projPoints": 6
+          "projPoints": 6.1
         },
         {
           "name": "Jared Goff",
