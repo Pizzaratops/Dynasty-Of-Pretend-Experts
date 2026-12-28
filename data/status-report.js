@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-28T01:45:51.840Z",
+  "generatedAt": "2026-12-28T08:56:57.839Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -369,7 +369,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 19.2,
           "last3AvgPoints": 12.7,
-          "projPoints": 10.9
+          "projPoints": 10.8
         },
         {
           "name": "Tory Horton",
@@ -1916,7 +1916,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 6.6,
           "last3AvgPoints": 15.9,
-          "projPoints": 18.2
+          "projPoints": 18.3
         },
         {
           "name": "Chris Godwin Jr.",
