@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-28T08:56:57.839Z",
+  "generatedAt": "2026-12-28T20:25:41.316Z",
   "leagues": [
     {
       "id": "beyaz-sleeper-1312794408151687168",
@@ -358,7 +358,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 13.1,
           "last3AvgPoints": 7.7,
-          "projPoints": 9.3
+          "projPoints": 9.2
         },
         {
           "name": "Cam Skattebo",
@@ -1916,7 +1916,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 6.6,
           "last3AvgPoints": 15.9,
-          "projPoints": 18.3
+          "projPoints": 18.4
         },
         {
           "name": "Chris Godwin Jr.",
