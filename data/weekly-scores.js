@@ -1495,6 +1495,106 @@ const WEEKLY_SCORES = {
     "opponentPoints": 105.64,
     "playoff": true
    }
+  ],
+  "16": [
+   {
+    "teamId": "milchreis",
+    "points": 138.5,
+    "opponentId": "r4xon",
+    "opponentPoints": 125.54,
+    "playoff": true
+   },
+   {
+    "teamId": "r4xon",
+    "points": 125.54,
+    "opponentId": "milchreis",
+    "opponentPoints": 138.5,
+    "playoff": true
+   },
+   {
+    "teamId": "dickvanhurik",
+    "points": 134.04,
+    "opponentId": "giantmarv",
+    "opponentPoints": 145.96,
+    "playoff": true
+   },
+   {
+    "teamId": "giantmarv",
+    "points": 145.96,
+    "opponentId": "dickvanhurik",
+    "opponentPoints": 134.04,
+    "playoff": true
+   },
+   {
+    "teamId": "dseinn",
+    "points": 155.4,
+    "opponentId": "unicornsruegen",
+    "opponentPoints": 114.68,
+    "playoff": true
+   },
+   {
+    "teamId": "unicornsruegen",
+    "points": 114.68,
+    "opponentId": "dseinn",
+    "opponentPoints": 155.4,
+    "playoff": true
+   },
+   {
+    "teamId": "bomba12",
+    "points": 96.08,
+    "opponentId": "danfre",
+    "opponentPoints": 98.9,
+    "playoff": true
+   },
+   {
+    "teamId": "danfre",
+    "points": 98.9,
+    "opponentId": "bomba12",
+    "opponentPoints": 96.08,
+    "playoff": true
+   },
+   {
+    "teamId": "lovethecheesehead",
+    "points": 172.92,
+    "opponentId": "americagrizlies",
+    "opponentPoints": 131.64,
+    "playoff": true
+   },
+   {
+    "teamId": "americagrizlies",
+    "points": 131.64,
+    "opponentId": "lovethecheesehead",
+    "opponentPoints": 172.92,
+    "playoff": true
+   },
+   {
+    "teamId": "svennyg",
+    "points": 71.18,
+    "opponentId": "jiggydee2312",
+    "opponentPoints": 87.44,
+    "playoff": true
+   },
+   {
+    "teamId": "jiggydee2312",
+    "points": 87.44,
+    "opponentId": "svennyg",
+    "opponentPoints": 71.18,
+    "playoff": true
+   },
+   {
+    "teamId": "teambeermode",
+    "points": 64.42,
+    "opponentId": "angryducks",
+    "opponentPoints": 123.9,
+    "playoff": true
+   },
+   {
+    "teamId": "angryducks",
+    "points": 123.9,
+    "opponentId": "teambeermode",
+    "opponentPoints": 64.42,
+    "playoff": true
+   }
   ]
  }
 };

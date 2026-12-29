@@ -1719,6 +1719,120 @@ const POSITION_POINTS = {
     "kPts": 3,
     "defPts": 17
    }
+  },
+  "16": {
+   "milchreis": {
+    "qbPts": 7.4,
+    "rbPts": 43.4,
+    "wrPts": 53.7,
+    "tePts": 19,
+    "kPts": 6,
+    "defPts": 9
+   },
+   "bomba12": {
+    "qbPts": 11.22,
+    "rbPts": 5.9,
+    "wrPts": 59.96,
+    "tePts": 0,
+    "kPts": 8,
+    "defPts": 11
+   },
+   "svennyg": {
+    "qbPts": 21.88,
+    "rbPts": 11.3,
+    "wrPts": 20.3,
+    "tePts": 1.7,
+    "kPts": 10,
+    "defPts": 6
+   },
+   "jiggydee2312": {
+    "qbPts": 11.24,
+    "rbPts": 11.8,
+    "wrPts": 43.2,
+    "tePts": 4.2,
+    "kPts": 4,
+    "defPts": 13
+   },
+   "dickvanhurik": {
+    "qbPts": 14.34,
+    "rbPts": 55.6,
+    "wrPts": 39.2,
+    "tePts": 10.9,
+    "kPts": 6,
+    "defPts": 8
+   },
+   "teambeermode": {
+    "qbPts": 7.32,
+    "rbPts": 22.3,
+    "wrPts": 26.9,
+    "tePts": -0.1,
+    "kPts": 4,
+    "defPts": 4
+   },
+   "dseinn": {
+    "qbPts": 17.2,
+    "rbPts": 59.6,
+    "wrPts": 29,
+    "tePts": 22.6,
+    "kPts": 13,
+    "defPts": 14
+   },
+   "giantmarv": {
+    "qbPts": 14.06,
+    "rbPts": 30.2,
+    "wrPts": 62,
+    "tePts": 16.7,
+    "kPts": 10,
+    "defPts": 13
+   },
+   "r4xon": {
+    "qbPts": 4.64,
+    "rbPts": 63,
+    "wrPts": 28.7,
+    "tePts": 11.2,
+    "kPts": 8,
+    "defPts": 10
+   },
+   "danfre": {
+    "qbPts": 9.5,
+    "rbPts": 23.2,
+    "wrPts": 29.1,
+    "tePts": 12.1,
+    "kPts": 13,
+    "defPts": 12
+   },
+   "unicornsruegen": {
+    "qbPts": 21.48,
+    "rbPts": 48.4,
+    "wrPts": 11.9,
+    "tePts": 16.9,
+    "kPts": 4,
+    "defPts": 12
+   },
+   "lovethecheesehead": {
+    "qbPts": 20.42,
+    "rbPts": 57.5,
+    "wrPts": 80,
+    "tePts": 0,
+    "kPts": 9,
+    "defPts": 6
+   },
+   "americagrizlies": {
+    "qbPts": 26.14,
+    "rbPts": 32.9,
+    "wrPts": 43.9,
+    "tePts": 3.7,
+    "kPts": 18,
+    "defPts": 7
+   },
+   "angryducks": {
+    "qbPts": 13,
+    "rbPts": 16.8,
+    "wrPts": 54.8,
+    "tePts": 21.3,
+    "kPts": 10,
+    "defPts": 8
+   }
   }
  }
 };

@@ -8337,6 +8337,558 @@ const FANTASY_POWER_SCORE = {
           }
         }
       ]
+    },
+    "16": {
+      "cumulative": [
+        {
+          "teamId": "milchreis",
+          "values": {
+            "pointsFor": 150.39,
+            "pointsAgainst": 134.48,
+            "qbPts": 21.33,
+            "rbPts": 34.05,
+            "wrPts": 61.84,
+            "tePts": 18.05
+          },
+          "ranks": {
+            "pointsFor": 1,
+            "pointsAgainst": 14,
+            "qbPts": 3,
+            "rbPts": 6,
+            "wrPts": 2,
+            "tePts": 4
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "bomba12",
+          "values": {
+            "pointsFor": 140.94,
+            "pointsAgainst": 120.36,
+            "qbPts": 15.86,
+            "rbPts": 28.64,
+            "wrPts": 72.11,
+            "tePts": 8.27
+          },
+          "ranks": {
+            "pointsFor": 5,
+            "pointsAgainst": 5,
+            "qbPts": 10,
+            "rbPts": 8,
+            "wrPts": 1,
+            "tePts": 12
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "svennyg",
+          "values": {
+            "pointsFor": 108.09,
+            "pointsAgainst": 120.35,
+            "qbPts": 20.93,
+            "rbPts": 31.78,
+            "wrPts": 31.14,
+            "tePts": 8.3
+          },
+          "ranks": {
+            "pointsFor": 12,
+            "pointsAgainst": 4,
+            "qbPts": 4,
+            "rbPts": 7,
+            "wrPts": 11,
+            "tePts": 11
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "jiggydee2312",
+          "values": {
+            "pointsFor": 103.37,
+            "pointsAgainst": 118.23,
+            "qbPts": 19.14,
+            "rbPts": 18.14,
+            "wrPts": 30.25,
+            "tePts": 19.47
+          },
+          "ranks": {
+            "pointsFor": 13,
+            "pointsAgainst": 3,
+            "qbPts": 6,
+            "rbPts": 13,
+            "wrPts": 12,
+            "tePts": 2
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "dickvanhurik",
+          "values": {
+            "pointsFor": 147.6,
+            "pointsAgainst": 125.32,
+            "qbPts": 15.74,
+            "rbPts": 46.27,
+            "wrPts": 58.24,
+            "tePts": 12.04
+          },
+          "ranks": {
+            "pointsFor": 2,
+            "pointsAgainst": 7,
+            "qbPts": 11,
+            "rbPts": 4,
+            "wrPts": 3,
+            "tePts": 7
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "teambeermode",
+          "values": {
+            "pointsFor": 110.67,
+            "pointsAgainst": 132.26,
+            "qbPts": 14.16,
+            "rbPts": 24.52,
+            "wrPts": 42.78,
+            "tePts": 11.4
+          },
+          "ranks": {
+            "pointsFor": 11,
+            "pointsAgainst": 13,
+            "qbPts": 13,
+            "rbPts": 10,
+            "wrPts": 6,
+            "tePts": 9
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "dseinn",
+          "values": {
+            "pointsFor": 147.55,
+            "pointsAgainst": 131.45,
+            "qbPts": 17.08,
+            "rbPts": 63.48,
+            "wrPts": 35.9,
+            "tePts": 14.84
+          },
+          "ranks": {
+            "pointsFor": 3,
+            "pointsAgainst": 12,
+            "qbPts": 8,
+            "rbPts": 1,
+            "wrPts": 9,
+            "tePts": 5
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "giantmarv",
+          "values": {
+            "pointsFor": 140.53,
+            "pointsAgainst": 125.64,
+            "qbPts": 17.74,
+            "rbPts": 40.9,
+            "wrPts": 38.64,
+            "tePts": 26.24
+          },
+          "ranks": {
+            "pointsFor": 6,
+            "pointsAgainst": 8,
+            "qbPts": 7,
+            "rbPts": 5,
+            "wrPts": 8,
+            "tePts": 1
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "r4xon",
+          "values": {
+            "pointsFor": 146.7,
+            "pointsAgainst": 118.1,
+            "qbPts": 20.89,
+            "rbPts": 54.04,
+            "wrPts": 46.73,
+            "tePts": 7.98
+          },
+          "ranks": {
+            "pointsFor": 4,
+            "pointsAgainst": 2,
+            "qbPts": 5,
+            "rbPts": 2,
+            "wrPts": 5,
+            "tePts": 13
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "danfre",
+          "values": {
+            "pointsFor": 128.82,
+            "pointsAgainst": 120.5,
+            "qbPts": 16.86,
+            "rbPts": 50.9,
+            "wrPts": 30.24,
+            "tePts": 14.44
+          },
+          "ranks": {
+            "pointsFor": 7,
+            "pointsAgainst": 6,
+            "qbPts": 9,
+            "rbPts": 3,
+            "wrPts": 13,
+            "tePts": 6
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "unicornsruegen",
+          "values": {
+            "pointsFor": 119.24,
+            "pointsAgainst": 127.5,
+            "qbPts": 23.83,
+            "rbPts": 27.28,
+            "wrPts": 33.13,
+            "tePts": 18.19
+          },
+          "ranks": {
+            "pointsFor": 9,
+            "pointsAgainst": 9,
+            "qbPts": 1,
+            "rbPts": 9,
+            "wrPts": 10,
+            "tePts": 3
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "lovethecheesehead",
+          "values": {
+            "pointsFor": 64.18,
+            "pointsAgainst": 129.85,
+            "qbPts": 5.17,
+            "rbPts": 15.53,
+            "wrPts": 29.9,
+            "tePts": 5.92
+          },
+          "ranks": {
+            "pointsFor": 14,
+            "pointsAgainst": 11,
+            "qbPts": 14,
+            "rbPts": 14,
+            "wrPts": 14,
+            "tePts": 14
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "americagrizlies",
+          "values": {
+            "pointsFor": 113.1,
+            "pointsAgainst": 127.94,
+            "qbPts": 23.43,
+            "rbPts": 21.05,
+            "wrPts": 41.12,
+            "tePts": 11.75
+          },
+          "ranks": {
+            "pointsFor": 10,
+            "pointsAgainst": 10,
+            "qbPts": 2,
+            "rbPts": 11,
+            "wrPts": 7,
+            "tePts": 8
+          },
+          "gamesPlayed": 16
+        },
+        {
+          "teamId": "angryducks",
+          "values": {
+            "pointsFor": 120.11,
+            "pointsAgainst": 114.33,
+            "qbPts": 15.08,
+            "rbPts": 18.26,
+            "wrPts": 57.89,
+            "tePts": 11.13
+          },
+          "ranks": {
+            "pointsFor": 8,
+            "pointsAgainst": 1,
+            "qbPts": 12,
+            "rbPts": 12,
+            "wrPts": 4,
+            "tePts": 10
+          },
+          "gamesPlayed": 16
+        }
+      ],
+      "weekly": [
+        {
+          "teamId": "milchreis",
+          "values": {
+            "pointsFor": 138.5,
+            "pointsAgainst": 125.54,
+            "qbPts": 7.4,
+            "rbPts": 43.4,
+            "wrPts": 53.7,
+            "tePts": 19
+          },
+          "ranks": {
+            "pointsFor": 4,
+            "pointsAgainst": 8,
+            "qbPts": 12,
+            "rbPts": 6,
+            "wrPts": 5,
+            "tePts": 3
+          }
+        },
+        {
+          "teamId": "bomba12",
+          "values": {
+            "pointsFor": 96.08,
+            "pointsAgainst": 98.9,
+            "qbPts": 11.22,
+            "rbPts": 5.9,
+            "wrPts": 59.96,
+            "tePts": 0
+          },
+          "ranks": {
+            "pointsFor": 11,
+            "pointsAgainst": 5,
+            "qbPts": 10,
+            "rbPts": 14,
+            "wrPts": 3,
+            "tePts": 12
+          }
+        },
+        {
+          "teamId": "svennyg",
+          "values": {
+            "pointsFor": 71.18,
+            "pointsAgainst": 87.44,
+            "qbPts": 21.88,
+            "rbPts": 11.3,
+            "wrPts": 20.3,
+            "tePts": 1.7
+          },
+          "ranks": {
+            "pointsFor": 13,
+            "pointsAgainst": 3,
+            "qbPts": 2,
+            "rbPts": 13,
+            "wrPts": 13,
+            "tePts": 11
+          }
+        },
+        {
+          "teamId": "jiggydee2312",
+          "values": {
+            "pointsFor": 87.44,
+            "pointsAgainst": 71.18,
+            "qbPts": 11.24,
+            "rbPts": 11.8,
+            "wrPts": 43.2,
+            "tePts": 4.2
+          },
+          "ranks": {
+            "pointsFor": 12,
+            "pointsAgainst": 2,
+            "qbPts": 9,
+            "rbPts": 12,
+            "wrPts": 7,
+            "tePts": 9
+          }
+        },
+        {
+          "teamId": "dickvanhurik",
+          "values": {
+            "pointsFor": 134.04,
+            "pointsAgainst": 145.96,
+            "qbPts": 14.34,
+            "rbPts": 55.6,
+            "wrPts": 39.2,
+            "tePts": 10.9
+          },
+          "ranks": {
+            "pointsFor": 5,
+            "pointsAgainst": 12,
+            "qbPts": 6,
+            "rbPts": 4,
+            "wrPts": 8,
+            "tePts": 8
+          }
+        },
+        {
+          "teamId": "teambeermode",
+          "values": {
+            "pointsFor": 64.42,
+            "pointsAgainst": 123.9,
+            "qbPts": 7.32,
+            "rbPts": 22.3,
+            "wrPts": 26.9,
+            "tePts": -0.1
+          },
+          "ranks": {
+            "pointsFor": 14,
+            "pointsAgainst": 7,
+            "qbPts": 13,
+            "rbPts": 10,
+            "wrPts": 12,
+            "tePts": 14
+          }
+        },
+        {
+          "teamId": "dseinn",
+          "values": {
+            "pointsFor": 155.4,
+            "pointsAgainst": 114.68,
+            "qbPts": 17.2,
+            "rbPts": 59.6,
+            "wrPts": 29,
+            "tePts": 22.6
+          },
+          "ranks": {
+            "pointsFor": 2,
+            "pointsAgainst": 6,
+            "qbPts": 5,
+            "rbPts": 2,
+            "wrPts": 10,
+            "tePts": 1
+          }
+        },
+        {
+          "teamId": "giantmarv",
+          "values": {
+            "pointsFor": 145.96,
+            "pointsAgainst": 134.04,
+            "qbPts": 14.06,
+            "rbPts": 30.2,
+            "wrPts": 62,
+            "tePts": 16.7
+          },
+          "ranks": {
+            "pointsFor": 3,
+            "pointsAgainst": 10,
+            "qbPts": 7,
+            "rbPts": 8,
+            "wrPts": 2,
+            "tePts": 5
+          }
+        },
+        {
+          "teamId": "r4xon",
+          "values": {
+            "pointsFor": 125.54,
+            "pointsAgainst": 138.5,
+            "qbPts": 4.64,
+            "rbPts": 63,
+            "wrPts": 28.7,
+            "tePts": 11.2
+          },
+          "ranks": {
+            "pointsFor": 7,
+            "pointsAgainst": 11,
+            "qbPts": 14,
+            "rbPts": 1,
+            "wrPts": 11,
+            "tePts": 7
+          }
+        },
+        {
+          "teamId": "danfre",
+          "values": {
+            "pointsFor": 98.9,
+            "pointsAgainst": 96.08,
+            "qbPts": 9.5,
+            "rbPts": 23.2,
+            "wrPts": 29.1,
+            "tePts": 12.1
+          },
+          "ranks": {
+            "pointsFor": 10,
+            "pointsAgainst": 4,
+            "qbPts": 11,
+            "rbPts": 9,
+            "wrPts": 9,
+            "tePts": 6
+          }
+        },
+        {
+          "teamId": "unicornsruegen",
+          "values": {
+            "pointsFor": 114.68,
+            "pointsAgainst": 155.4,
+            "qbPts": 21.48,
+            "rbPts": 48.4,
+            "wrPts": 11.9,
+            "tePts": 16.9
+          },
+          "ranks": {
+            "pointsFor": 9,
+            "pointsAgainst": 13,
+            "qbPts": 3,
+            "rbPts": 5,
+            "wrPts": 14,
+            "tePts": 4
+          }
+        },
+        {
+          "teamId": "lovethecheesehead",
+          "values": {
+            "pointsFor": 172.92,
+            "pointsAgainst": 131.64,
+            "qbPts": 20.42,
+            "rbPts": 57.5,
+            "wrPts": 80,
+            "tePts": 0
+          },
+          "ranks": {
+            "pointsFor": 1,
+            "pointsAgainst": 9,
+            "qbPts": 4,
+            "rbPts": 3,
+            "wrPts": 1,
+            "tePts": 13
+          }
+        },
+        {
+          "teamId": "americagrizlies",
+          "values": {
+            "pointsFor": 131.64,
+            "pointsAgainst": 172.92,
+            "qbPts": 26.14,
+            "rbPts": 32.9,
+            "wrPts": 43.9,
+            "tePts": 3.7
+          },
+          "ranks": {
+            "pointsFor": 6,
+            "pointsAgainst": 14,
+            "qbPts": 1,
+            "rbPts": 7,
+            "wrPts": 6,
+            "tePts": 10
+          }
+        },
+        {
+          "teamId": "angryducks",
+          "values": {
+            "pointsFor": 123.9,
+            "pointsAgainst": 64.42,
+            "qbPts": 13,
+            "rbPts": 16.8,
+            "wrPts": 54.8,
+            "tePts": 21.3
+          },
+          "ranks": {
+            "pointsFor": 8,
+            "pointsAgainst": 1,
+            "qbPts": 8,
+            "rbPts": 11,
+            "wrPts": 4,
+            "tePts": 2
+          }
+        }
+      ]
     }
   }
 };
